@@ -1,0 +1,2 @@
+Placez ici le fichier du bot, nommé bot.zip (ou ajustez BOT_ZIP_PATH dans .env).
+Idéalement, ce dossier doit être HORS du dossier public/ accessible par le web.

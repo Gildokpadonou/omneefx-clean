@@ -1,0 +1,4 @@
+# Si l'hébergeur ne permet pas de fixer la racine web sur /public,
+# ce fichier bloque l'accès direct aux dossiers sensibles.
+RedirectMatch 403 ^/?(src|storage|vendor)(/.*)?$
+RedirectMatch 403 ^/?\.env$

@@ -1,0 +1,20 @@
+# Secrets & config locale
+.env
+
+# Dépendances (réinstallées via composer)
+/vendor/
+
+# Données & produit — NE JAMAIS committer
+/storage/app.sqlite
+/storage/*.sqlite
+/storage/bots/*.zip
+/storage/bots/*.ex5
+
+# Archives
+*.zip
+
+# OS / éditeurs
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

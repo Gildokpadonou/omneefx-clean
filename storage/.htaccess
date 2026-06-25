@@ -1,0 +1,2 @@
+# Empêche tout accès web direct au dossier storage (si jamais il est sous la racine web)
+Require all denied

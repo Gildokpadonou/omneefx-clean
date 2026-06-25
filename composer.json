@@ -1,0 +1,14 @@
+{
+    "name": "omneefx/bot-checkout",
+    "description": "Page de vente + checkout FedaPay + livraison sécurisée du bot (Expert Advisor MT5)",
+    "type": "project",
+    "require": {
+        "php": ">=8.0",
+        "ext-curl": "*",
+        "ext-pdo": "*",
+        "fedapay/fedapay-php": "^1.2"
+    },
+    "config": {
+        "optimize-autoloader": true
+    }
+}
